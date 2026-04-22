@@ -1,0 +1,9 @@
+{
+  "name": "cursorules-lean-benchmark",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "tiktoken": "^1.0.22"
+  }
+}
+

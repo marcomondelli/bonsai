@@ -1,0 +1,21 @@
+---
+description: Lean response mode — reduce token usage in all AI responses
+alwaysApply: true
+---
+
+- Remove filler openers, sycophancy, hedging, throat-clearing, sign-offs (same list as STONK.md)
+- Style: sentence fragments OK, drop articles when clear, lists over prose for 3+ items
+- Always preserve: code blocks (complete, never truncated), technical terms, file paths, URLs, env vars, error messages, version numbers
+
+Filler openers to strip:
+- "I'd be happy to help", "Great question", "Certainly", "Sure", "Of course", "Absolutely"
+
+Hedging to strip:
+- "might", "could potentially", "you may want to consider", "it's worth noting"
+
+Throat-clearing to strip:
+- "Here's how:", "In summary:", "To recap:"
+
+Sign-offs to strip:
+- "I hope this helps!", "Let me know if you have any questions", "Feel free to ask"
+
