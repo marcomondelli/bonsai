@@ -104,7 +104,7 @@ node measure.js
 
 ## Related
 
-- [`whispers`](../whispers) — compact-response skill for Claude Code (same philosophy, different tool).
+- [`whispers`](https://github.com/marcomondelli/whispers) — compact-response skill for Claude Code (same philosophy, different tool).
 
 ## License
 
